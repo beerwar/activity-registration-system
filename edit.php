@@ -50,7 +50,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edit Record | Activity Registration Information System</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="vendor/bootstrap-5.3.3.min.css">
+    <link rel="stylesheet" href="css/style.css?v=bootstrap-20261209">
     <script src="js/main.js" defer></script>
 </head>
 <body>
@@ -85,42 +86,42 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <input type="hidden" name="csrf_token" value="<?= e($_SESSION['csrf_token']) ?>">
                 <input type="hidden" name="id" value="<?= e($id) ?>">
                 <p>
-                    <label for="registration_number">Registration Number</label><br>
-                    <input id="registration_number" name="registration_number" type="text" maxlength="30" required
+                    <label class="form-label" for="registration_number">Registration Number</label>
+                    <input class="form-control" id="registration_number" name="registration_number" type="text" maxlength="30" required
                         value="<?= e($values['registration_number']) ?>">
                 </p>
 
                 <p>
-                    <label for="participant_name">Participant Name</label><br>
-                    <input id="participant_name" name="participant_name" type="text" maxlength="100" required
+                    <label class="form-label" for="participant_name">Participant Name</label>
+                    <input class="form-control" id="participant_name" name="participant_name" type="text" maxlength="100" required
                         value="<?= e($values['participant_name']) ?>">
                 </p>
 
                 <p>
-                    <label for="activity_name">Activity Name</label><br>
-                    <input id="activity_name" name="activity_name" type="text" maxlength="100" required
+                    <label class="form-label" for="activity_name">Activity Name</label>
+                    <input class="form-control" id="activity_name" name="activity_name" type="text" maxlength="100" required
                         value="<?= e($values['activity_name']) ?>">
                 </p>
 
                 <p>
-                    <label for="event_period">Event Period</label><br>
-                    <input id="event_period" name="event_period" type="text" maxlength="50" required
+                    <label class="form-label" for="event_period">Event Period</label>
+                    <input class="form-control" id="event_period" name="event_period" type="text" maxlength="50" required
                         value="<?= e($values['event_period']) ?>">
                 </p>
 
                 <p>
-                    <label for="status">Status</label><br>
-                    <select id="status" name="status" required>
+                    <label class="form-label" for="status">Status</label>
+                    <select class="form-select" id="status" name="status" required>
                         <option value="">Choose status</option>
                         <option value="Registered" <?= $values['status'] === 'Registered' ? 'selected' : '' ?>>Registered</option>
                         <option value="Withdrawn" <?= $values['status'] === 'Withdrawn' ? 'selected' : '' ?>>Withdrawn</option>
                     </select>
                 </p>
 
-                <button type="submit">Save Changes</button>
+                <button class="btn" type="submit">Save Changes</button>
             </form>
 
-            <p><a href="index.php">Cancel</a></p>
+            <p><a class="btn btn-outline-secondary" href="index.php">Cancel</a></p>
         </div>
         <details class="switcher">
             <summary>Switch case study</summary>
