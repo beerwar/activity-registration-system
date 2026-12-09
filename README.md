@@ -24,3 +24,7 @@ http://localhost/activity-registration-system/index.php
 ## Features
 
 Create, list, view, edit, and delete records. Status must be Registered or Withdrawn. Withdrawal keeps the record. PHP checks required fields and case rules on both forms. Deletion requires confirmation.
+
+## Website interface
+
+The record list supports search and column sorting. Forms and tables adapt to small screens, and the navigation links back to the compilation and other systems.
